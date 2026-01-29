@@ -63,5 +63,3 @@ https://shailesh-kolap.hashnode.dev/css-selectors-101-targeting-elements-with-pr
 https://shailesh-kolap.hashnode.dev/getting-started-with-curl  
 
 ---
-
-**End of Submission**
